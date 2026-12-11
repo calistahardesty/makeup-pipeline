@@ -1,0 +1,399 @@
+product_id,brand,product_type,tag
+1048,Colourpop,Lip Liner,cruelty free
+1048,Colourpop,Lip Liner,vegan
+1047,Colourpop,Lipstick,cruelty free
+1047,Colourpop,Lipstick,vegan
+1046,Colourpop,Lipstick,cruelty free
+1046,Colourpop,Lipstick,vegan
+1045,Colourpop,Foundation,cruelty free
+1045,Colourpop,Foundation,vegan
+1044,Boosh,Lipstick,chemical free
+1044,Boosh,Lipstick,organic
+1043,Deciem,Foundation,water free
+1043,Deciem,Foundation,cruelty free
+1043,Deciem,Foundation,alcohol free
+1043,Deciem,Foundation,oil free
+1043,Deciem,Foundation,silicone free
+1043,Deciem,Foundation,vegan
+1043,Deciem,Foundation,gluten free
+1042,Deciem,Foundation,water free
+1042,Deciem,Foundation,cruelty free
+1042,Deciem,Foundation,alcohol free
+1042,Deciem,Foundation,oil free
+1042,Deciem,Foundation,silicone free
+1042,Deciem,Foundation,vegan
+1042,Deciem,Foundation,gluten free
+1041,Zorah Biocosmetiques,Eyeliner,purpicks
+1041,Zorah Biocosmetiques,Eyeliner,ecocert
+1040,Zorah Biocosmetiques,Eyeshadow,purpicks
+1040,Zorah Biocosmetiques,Eyeshadow,ecocert
+1039,W3Llpeople,Foundation,ewg verified
+1039,W3Llpeople,Foundation,purpicks
+1039,W3Llpeople,Foundation,gluten free
+1038,Sally B'S Skin Yummies,Eyeshadow,ewg verified
+1038,Sally B'S Skin Yummies,Eyeshadow,purpicks
+1037,Sally B'S Skin Yummies,Lipstick,ewg verified
+1037,Sally B'S Skin Yummies,Lipstick,purpicks
+1036,Rejuva Minerals,Eyeshadow,purpicks
+1036,Rejuva Minerals,Eyeshadow,ewg verified
+1036,Rejuva Minerals,Eyeshadow,hypoallergenic
+1036,Rejuva Minerals,Eyeshadow,no talc
+1035,Rejuva Minerals,Blush,purpicks
+1035,Rejuva Minerals,Blush,ewg verified
+1035,Rejuva Minerals,Blush,hypoallergenic
+1035,Rejuva Minerals,Blush,no talc
+1034,Rejuva Minerals,Eyeshadow,purpicks
+1034,Rejuva Minerals,Eyeshadow,ewg verified
+1034,Rejuva Minerals,Eyeshadow,vegan
+1034,Rejuva Minerals,Eyeshadow,organic
+1033,Rejuva Minerals,Foundation,purpicks
+1033,Rejuva Minerals,Foundation,ewg verified
+1033,Rejuva Minerals,Foundation,hypoallergenic
+1033,Rejuva Minerals,Foundation,no talc
+1032,Rejuva Minerals,Bronzer,purpicks
+1032,Rejuva Minerals,Bronzer,ewg verified
+1032,Rejuva Minerals,Bronzer,vegan
+1032,Rejuva Minerals,Bronzer,gluten free
+1031,Rejuva Minerals,Bronzer,purpicks
+1031,Rejuva Minerals,Bronzer,ewg verified
+1031,Rejuva Minerals,Bronzer,vegan
+1031,Rejuva Minerals,Bronzer,gluten free
+1030,Penny Lane Organics,Lipstick,purpicks
+1030,Penny Lane Organics,Lipstick,certclean
+1030,Penny Lane Organics,Lipstick,vegan
+1030,Penny Lane Organics,Lipstick,chemical free
+1030,Penny Lane Organics,Lipstick,gluten free
+1029,Nudus,Lipstick,purpicks
+1028,Marienatie,Foundation,purpicks
+1028,Marienatie,Foundation,certclean
+1027,Marienatie,Eyeshadow,purpicks
+1027,Marienatie,Eyeshadow,certclean
+1026,Marienatie,Blush,purpicks
+1026,Marienatie,Blush,certclean
+1025,Marienatie,Mascara,purpicks
+1025,Marienatie,Mascara,certclean
+1024,Marienatie,Eyeshadow,purpicks
+1024,Marienatie,Eyeshadow,certclean
+1023,Marienatie,Lipstick,purpicks
+1023,Marienatie,Lipstick,certclean
+1023,Marienatie,Lipstick,vegan
+1023,Marienatie,Lipstick,gluten free
+1022,Marienatie,Lipstick,purpicks
+1022,Marienatie,Lipstick,certclean
+1021,Marienatie,Eyeliner,purpicks
+1021,Marienatie,Eyeliner,certclean
+1021,Marienatie,Eyeliner,vegan
+1021,Marienatie,Eyeliner,gluten free
+1020,Marienatie,Eyeliner,purpicks
+1020,Marienatie,Eyeliner,certclean
+1019,Maia'S Mineral Galaxy,Eyebrow,ewg verified
+1019,Maia'S Mineral Galaxy,Eyebrow,purpicks
+1018,Lotus Cosmetics Usa,Mascara,purpicks
+1018,Lotus Cosmetics Usa,Mascara,organic
+1018,Lotus Cosmetics Usa,Mascara,usda organic
+1017,Lotus Cosmetics Usa,Blush,purpicks
+1017,Lotus Cosmetics Usa,Blush,organic
+1017,Lotus Cosmetics Usa,Blush,usda organic
+1016,Lotus Cosmetics Usa,Eyeshadow,purpicks
+1016,Lotus Cosmetics Usa,Eyeshadow,organic
+1016,Lotus Cosmetics Usa,Eyeshadow,usda organic
+1015,Lotus Cosmetics Usa,Eyeshadow,purpicks
+1015,Lotus Cosmetics Usa,Eyeshadow,organic
+1015,Lotus Cosmetics Usa,Eyeshadow,usda organic
+1014,Lotus Cosmetics Usa,Eyeshadow,purpicks
+1014,Lotus Cosmetics Usa,Eyeshadow,organic
+1014,Lotus Cosmetics Usa,Eyeshadow,usda organic
+1013,Lotus Cosmetics Usa,Eyeshadow,purpicks
+1013,Lotus Cosmetics Usa,Eyeshadow,organic
+1013,Lotus Cosmetics Usa,Eyeshadow,usda organic
+1012,Lotus Cosmetics Usa,Eyeshadow,purpicks
+1012,Lotus Cosmetics Usa,Eyeshadow,organic
+1012,Lotus Cosmetics Usa,Eyeshadow,usda organic
+1011,Green People,Mascara,purpicks
+1011,Green People,Mascara,ecocert
+1010,Coastal Classic Creation,Lipstick,purpicks
+1010,Coastal Classic Creation,Lipstick,ewg verified
+1010,Coastal Classic Creation,Lipstick,hypoallergenic
+1010,Coastal Classic Creation,Lipstick,no talc
+1009,C'Est Moi,Lipstick,purpicks
+1009,C'Est Moi,Lipstick,ewg verified
+1009,C'Est Moi,Lipstick,hypoallergenic
+1009,C'Est Moi,Lipstick,no talc
+1008,C'Est Moi,Mascara,purpicks
+1008,C'Est Moi,Mascara,ewg verified
+1008,C'Est Moi,Mascara,hypoallergenic
+1008,C'Est Moi,Mascara,no talc
+1007,C'Est Moi,Lip Liner,purpicks
+1007,C'Est Moi,Lip Liner,ewg verified
+1007,C'Est Moi,Lip Liner,hypoallergenic
+1007,C'Est Moi,Lip Liner,no talc
+1006,C'Est Moi,Eyeliner,purpicks
+1006,C'Est Moi,Eyeliner,ewg verified
+1006,C'Est Moi,Eyeliner,hypoallergenic
+1006,C'Est Moi,Eyeliner,no talc
+1005,Alva,Eyeshadow,purpicks
+1005,Alva,Eyeshadow,organic
+1005,Alva,Eyeshadow,vegan
+514,Marcelle,Bronzer,canadian
+506,Marcelle,Bronzer,canadian
+503,Physicians Formula,Bronzer,gluten free
+503,Physicians Formula,Bronzer,natural
+497,Physicians Formula,Bronzer,gluten free
+487,Physicians Formula,Bronzer,gluten free
+485,Milani,Bronzer,vegan
+484,Physicians Formula,Bronzer,gluten free
+484,Physicians Formula,Bronzer,natural
+483,Dr. Hauschka,Bronzer,natural
+481,Pure Anada,Bronzer,canadian
+481,Pure Anada,Bronzer,natural
+479,Physicians Formula,Bronzer,gluten free
+478,E.L.F.,Bronzer,vegan
+467,Sante,Blush,natural
+462,Physicians Formula,Bronzer,gluten free
+461,Dr. Hauschka,Bronzer,organic
+461,Dr. Hauschka,Bronzer,natural
+459,Mineral Fusion,Blush,gluten free
+459,Mineral Fusion,Blush,natural
+456,Physicians Formula,Blush,gluten free
+454,E.L.F.,Blush,vegan
+451,Physicians Formula,Blush,gluten free
+446,Physicians Formula,Blush,gluten free
+445,Pure Anada,Blush,canadian
+445,Pure Anada,Blush,natural
+444,Physicians Formula,Blush,gluten free
+442,Physicians Formula,Blush,gluten free
+441,E.L.F.,Blush,vegan
+440,Pure Anada,Blush,canadian
+440,Pure Anada,Blush,natural
+438,Physicians Formula,Bronzer,gluten free
+438,Physicians Formula,Bronzer,natural
+437,Pure Anada,Blush,natural
+437,Pure Anada,Blush,vegan
+437,Pure Anada,Blush,gluten free
+437,Pure Anada,Blush,non-gmo
+437,Pure Anada,Blush,canadian
+431,E.L.F.,Bronzer,vegan
+429,Physicians Formula,Blush,gluten free
+418,Marcelle,Blush,canadian
+415,Physicians Formula,Blush,gluten free
+408,Marcelle,Lip Liner,canadian
+405,Marcelle,Lip Liner,canadian
+405,Marcelle,Lip Liner,gluten free
+403,Marcelle,Lip Liner,canadian
+403,Marcelle,Lip Liner,gluten free
+395,E.L.F.,Lip Liner,vegan
+392,Sante,Lip Liner,vegan
+392,Sante,Lip Liner,gluten free
+392,Sante,Lip Liner,natural
+391,Marcelle,Foundation,canadian
+389,Marcelle,Foundation,canadian
+388,Physicians Formula,Foundation,gluten free
+387,Physicians Formula,Foundation,gluten free
+385,Sante,Foundation,natural
+378,E.L.F.,Foundation,vegan
+377,Mineral Fusion,Foundation,vegan
+377,Mineral Fusion,Foundation,gluten free
+377,Mineral Fusion,Foundation,natural
+376,Pure Anada,Foundation,canadian
+376,Pure Anada,Foundation,natural
+374,Physicians Formula,Foundation,gluten free
+374,Physicians Formula,Foundation,natural
+370,Physicians Formula,Blush,gluten free
+369,Physicians Formula,Foundation,gluten free
+368,Physicians Formula,Foundation,gluten free
+367,Pure Anada,Foundation,canadian
+367,Pure Anada,Foundation,natural
+365,Physicians Formula,Foundation,gluten free
+364,Pure Anada,Foundation,canadian
+364,Pure Anada,Foundation,natural
+356,Mineral Fusion,Foundation,gluten free
+356,Mineral Fusion,Foundation,natural
+340,Physicians Formula,Foundation,gluten free
+333,Physicians Formula,Foundation,gluten free
+323,Dr. Hauschka,Foundation,vegan
+323,Dr. Hauschka,Foundation,natural
+322,E.L.F.,Foundation,vegan
+316,Pure Anada,Foundation,canadian
+316,Pure Anada,Foundation,natural
+315,E.L.F.,Foundation,vegan
+312,E.L.F.,Eyeshadow,vegan
+310,Dr. Hauschka,Eyeshadow,natural
+308,Sante,Eyeshadow,vegan
+308,Sante,Eyeshadow,gluten free
+308,Sante,Eyeshadow,natural
+306,Physicians Formula,Eyeshadow,gluten free
+304,E.L.F.,Eyeshadow,vegan
+301,Physicians Formula,Eyeshadow,gluten free
+296,Physicians Formula,Bronzer,gluten free
+294,Pacifica,Eyeshadow,vegan
+294,Pacifica,Eyeshadow,natural
+292,E.L.F.,Eyeshadow,vegan
+290,Dr. Hauschka,Eyeshadow,natural
+288,Pacifica,Eyeshadow,vegan
+288,Pacifica,Eyeshadow,natural
+287,Mistura,Eyeshadow,canadian
+284,E.L.F.,Eyeshadow,vegan
+283,Pacifica,Eyeshadow,vegan
+283,Pacifica,Eyeshadow,gluten free
+283,Pacifica,Eyeshadow,natural
+281,Pure Anada,Eyeshadow,canadian
+281,Pure Anada,Eyeshadow,natural
+278,Pacifica,Blush,vegan
+278,Pacifica,Blush,gluten free
+278,Pacifica,Blush,natural
+277,Physicians Formula,Eyeshadow,gluten free
+275,Pure Anada,Eyeshadow,natural
+275,Pure Anada,Eyeshadow,vegan
+275,Pure Anada,Eyeshadow,gluten free
+275,Pure Anada,Eyeshadow,non-gmo
+275,Pure Anada,Eyeshadow,canadian
+274,Pacifica,Bronzer,vegan
+274,Pacifica,Bronzer,natural
+262,Physicians Formula,Eyeliner,gluten free
+262,Physicians Formula,Eyeliner,natural
+259,Physicians Formula,Eyeliner,gluten free
+256,Marcelle,Eyeshadow,canadian
+254,Pacifica,Lip Liner,natural
+252,Mineral Fusion,Eyeliner,gluten free
+252,Mineral Fusion,Eyeliner,natural
+248,Pacifica,Eyeliner,vegan
+248,Pacifica,Eyeliner,gluten free
+248,Pacifica,Eyeliner,natural
+244,Marcelle,Eyeliner,canadian
+243,Physicians Formula,Eyeliner,gluten free
+238,Physicians Formula,Eyeliner,gluten free
+234,Sante,Eyeliner,vegan
+234,Sante,Eyeliner,gluten free
+234,Sante,Eyeliner,natural
+229,Pure Anada,Eyeliner,canadian
+229,Pure Anada,Eyeliner,natural
+204,Marcelle,Eyeliner,canadian
+204,Marcelle,Eyeliner,gluten free
+201,Marcelle,Eyeliner,canadian
+201,Marcelle,Eyeliner,gluten free
+198,Marcelle,Eyeliner,canadian
+198,Marcelle,Eyeliner,gluten free
+197,Physicians Formula,Eyeliner,gluten free
+196,Physicians Formula,Eyeliner,gluten free
+196,Physicians Formula,Eyeliner,natural
+192,Physicians Formula,Eyeliner,gluten free
+191,Zorah,Eyeliner,natural
+191,Zorah,Eyeliner,organic
+191,Zorah,Eyeliner,vegan
+191,Zorah,Eyeliner,gluten free
+191,Zorah,Eyeliner,canadian
+189,Physicians Formula,Eyeliner,gluten free
+188,Pacifica,Eyeshadow,vegan
+188,Pacifica,Eyeshadow,natural
+187,Suncoat,Eyeliner,canadian
+187,Suncoat,Eyeliner,vegan
+187,Suncoat,Eyeliner,natural
+182,E.L.F.,Eyeshadow,vegan
+180,E.L.F.,Eyeliner,vegan
+176,E.L.F.,Eyeliner,vegan
+173,Physicians Formula,Eyeliner,gluten free
+171,E.L.F.,Eyeliner,vegan
+168,Moov,Nail Polish,natural
+168,Moov,Nail Polish,vegan
+168,Moov,Nail Polish,gluten free
+168,Moov,Nail Polish,fair trade
+168,Moov,Nail Polish,sugar free
+168,Moov,Nail Polish,non-gmo
+168,Moov,Nail Polish,dairy free
+168,Moov,Nail Polish,canadian
+165,Moov,Nail Polish,natural
+165,Moov,Nail Polish,vegan
+165,Moov,Nail Polish,gluten free
+165,Moov,Nail Polish,fair trade
+165,Moov,Nail Polish,sugar free
+165,Moov,Nail Polish,non-gmo
+165,Moov,Nail Polish,dairy free
+165,Moov,Nail Polish,canadian
+161,Misa,Nail Polish,vegan
+156,Moov,Nail Polish,natural
+156,Moov,Nail Polish,vegan
+156,Moov,Nail Polish,gluten free
+156,Moov,Nail Polish,fair trade
+156,Moov,Nail Polish,sugar free
+156,Moov,Nail Polish,non-gmo
+156,Moov,Nail Polish,dairy free
+156,Moov,Nail Polish,canadian
+144,Pacifica,Nail Polish,vegan
+140,Pacifica,Nail Polish,vegan
+136,Sante,Nail Polish,natural
+135,Pure Anada,Nail Polish,canadian
+135,Pure Anada,Nail Polish,natural
+132,Pure Anada,Nail Polish,canadian
+132,Pure Anada,Nail Polish,natural
+129,Butter London,Nail Polish,vegan
+129,Butter London,Nail Polish,natural
+128,Suncoat,Nail Polish,canadian
+128,Suncoat,Nail Polish,natural
+126,Pure Anada,Nail Polish,natural
+126,Pure Anada,Nail Polish,vegan
+126,Pure Anada,Nail Polish,gluten free
+126,Pure Anada,Nail Polish,non-gmo
+126,Pure Anada,Nail Polish,canadian
+124,Mineral Fusion,Nail Polish,gluten free
+124,Mineral Fusion,Nail Polish,natural
+120,Suncoat,Nail Polish,canadian
+120,Suncoat,Nail Polish,natural
+119,Suncoat,Nail Polish,canadian
+119,Suncoat,Nail Polish,natural
+116,Piggy Paint,Nail Polish,natural
+115,Suncoat,Nail Polish,canadian
+115,Suncoat,Nail Polish,natural
+101,Mineral Fusion,Lipstick,vegan
+101,Mineral Fusion,Lipstick,gluten free
+101,Mineral Fusion,Lipstick,natural
+99,Dr. Hauschka,Lipstick,organic
+99,Dr. Hauschka,Lipstick,natural
+98,Marcelle,Lipstick,canadian
+98,Marcelle,Lipstick,gluten free
+92,Cargo Cosmetics,Lipstick,gluten free
+87,Dalish,Lipstick,canadian
+87,Dalish,Lipstick,natural
+71,Pacifica,Lipstick,vegan
+71,Pacifica,Lipstick,natural
+70,Burt'S Bees,Lipstick,natural
+62,Burt'S Bees,Lipstick,natural
+61,E.L.F.,Lipstick,vegan
+56,E.L.F.,Lipstick,vegan
+55,Pure Anada,Lipstick,natural
+55,Pure Anada,Lipstick,gluten free
+55,Pure Anada,Lipstick,non-gmo
+55,Pure Anada,Lipstick,peanut free product
+55,Pure Anada,Lipstick,canadian
+54,Mineral Fusion,Mascara,gluten free
+54,Mineral Fusion,Mascara,natural
+50,Zorah,Mascara,natural
+50,Zorah,Mascara,organic
+50,Zorah,Mascara,gluten free
+50,Zorah,Mascara,canadian
+48,Physicians Formula,Mascara,gluten free
+39,Physicians Formula,Mascara,natural
+39,Physicians Formula,Mascara,gluten free
+38,Marcelle,Mascara,canadian
+38,Marcelle,Mascara,gluten free
+37,E.L.F.,Mascara,vegan
+28,Physicians Formula,Mascara,natural
+28,Physicians Formula,Mascara,gluten free
+27,Dr. Hauschka,Mascara,natural
+26,E.L.F.,Mascara,vegan
+22,E.L.F.,Mascara,vegan
+17,Suncoat,Mascara,natural
+17,Suncoat,Mascara,vegan
+17,Suncoat,Mascara,canadian
+16,Pacifica,Mascara,natural
+16,Pacifica,Mascara,vegan
+15,Physicians Formula,Mascara,gluten free
+15,Physicians Formula,Mascara,natural
+5,Pacifica,Mascara,natural
+5,Pacifica,Mascara,vegan
+4,Physicians Formula,Mascara,natural
+4,Physicians Formula,Mascara,gluten free
+3,Physicians Formula,Mascara,natural
+3,Physicians Formula,Mascara,gluten free
+1,Pure Anada,Mascara,natural
+1,Pure Anada,Mascara,gluten free
+1,Pure Anada,Mascara,canadian

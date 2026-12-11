@@ -1,0 +1,234 @@
+brand,product_type,products,avg_price,min_price,avg_rating,shades
+Almay,Blush,1,14.49,14.49,4.0,3
+Almay,Bronzer,1,14.49,14.49,,1
+Almay,Eyeliner,3,10.99,10.99,4.17,7
+Almay,Eyeshadow,2,10.74,10.49,4.25,3
+Almay,Foundation,3,17.29,17.29,4.4,9
+Almay,Lipstick,1,8.99,8.99,,12
+Almay,Mascara,3,10.99,10.99,4.23,9
+Alva,Eyeshadow,1,9.95,9.95,,1
+Anna Sui,Blush,1,27.0,27.0,,6
+Anna Sui,Eyeliner,3,21.33,10.0,,5
+Anna Sui,Lipstick,1,26.0,26.0,,6
+Anna Sui,Nail Polish,1,15.0,15.0,,29
+Annabelle,Blush,1,7.99,7.99,,5
+Annabelle,Bronzer,1,11.99,11.99,5.0,2
+Annabelle,Eyeliner,7,9.56,6.99,4.95,15
+Annabelle,Foundation,1,10.99,10.99,5.0,5
+Annabelle,Lip Liner,1,9.99,9.99,,6
+Benefit,Bronzer,6,39.83,20.0,,2
+Benefit,Eyebrow,11,35.27,29.0,,36
+Benefit,Eyeliner,3,27.67,26.0,,18
+Benefit,Foundation,2,41.5,39.0,,9
+Benefit,Lipstick,13,22.92,19.0,,16
+Benefit,Mascara,6,26.83,16.0,,5
+Boosh,Lipstick,1,26.0,26.0,,15
+Burt'S Bees,Lipstick,2,9.99,9.99,4.1,18
+Butter London,Lipstick,1,28.96,28.96,,3
+Butter London,Nail Polish,1,22.0,22.0,5.0,24
+C'Est Moi,Eyeliner,1,,,,1
+C'Est Moi,Lip Liner,1,,,,6
+C'Est Moi,Lipstick,1,,,,3
+C'Est Moi,Mascara,1,,,,1
+Cargo Cosmetics,Blush,3,29.0,26.0,4.9,9
+Cargo Cosmetics,Bronzer,9,32.56,29.0,5.0,19
+Cargo Cosmetics,Eyeliner,2,20.5,19.0,4.7,6
+Cargo Cosmetics,Eyeshadow,1,19.0,19.0,5.0,4
+Cargo Cosmetics,Foundation,2,35.0,28.0,5.0,17
+Cargo Cosmetics,Lip Liner,1,19.0,19.0,5.0,0
+Cargo Cosmetics,Lipstick,2,28.0,24.0,4.4,17
+China Glaze,Nail Polish,1,8.0,8.0,4.7,2
+Clinique,Blush,8,23.99,18.9,,44
+Clinique,Bronzer,5,27.2,26.0,,16
+Clinique,Eyebrow,6,19.25,9.0,,20
+Clinique,Eyeliner,9,17.83,17.0,,46
+Clinique,Eyeshadow,12,21.84,14.0,,145
+Clinique,Foundation,34,27.21,17.5,,382
+Clinique,Lip Liner,2,17.5,17.5,,28
+Clinique,Lipstick,17,17.2,8.5,,189
+Coastal Classic Creation,Lipstick,1,,,,15
+Colourpop,Foundation,1,12.0,12.0,,42
+Colourpop,Lip Liner,1,5.0,5.0,,34
+Colourpop,Lipstick,2,5.5,5.5,,53
+Covergirl,Blush,7,9.7,6.99,4.66,0
+Covergirl,Bronzer,2,11.49,8.99,5.0,1
+Covergirl,Eyeliner,12,9.49,6.99,3.66,0
+Covergirl,Eyeshadow,5,7.39,4.49,4.52,3
+Covergirl,Foundation,10,11.29,8.99,4.29,11
+Covergirl,Lip Liner,1,9.99,9.99,,0
+Covergirl,Lipstick,4,11.86,10.49,5.0,11
+Covergirl,Mascara,12,8.74,6.99,4.66,0
+Covergirl,Nail Polish,1,5.99,5.99,,5
+Dalish,Lipstick,1,22.0,22.0,3.8,5
+Deciem,Foundation,2,6.8,6.7,,42
+Dior,Blush,5,31.12,27.5,,21
+Dior,Bronzer,1,36.5,36.5,,4
+Dior,Eyebrow,5,25.4,20.0,,15
+Dior,Eyeliner,6,23.5,19.5,,20
+Dior,Eyeshadow,11,38.5,22.5,,58
+Dior,Foundation,9,31.78,21.0,,32
+Dior,Lipstick,15,30.57,24.0,,178
+Dior,Mascara,8,25.5,25.5,,20
+Dior,Nail Polish,14,20.15,20.0,,64
+Dr. Hauschka,Bronzer,3,40.0,31.0,4.8,4
+Dr. Hauschka,Eyeliner,2,27.0,24.0,4.2,4
+Dr. Hauschka,Eyeshadow,2,32.5,22.0,4.9,9
+Dr. Hauschka,Foundation,2,37.0,35.0,4.7,5
+Dr. Hauschka,Lipstick,2,30.5,27.0,4.95,4
+Dr. Hauschka,Mascara,1,33.0,33.0,4.3,3
+E.L.F.,Blush,2,9.99,9.99,4.7,8
+E.L.F.,Bronzer,5,5.19,3.99,4.35,16
+E.L.F.,Eyeliner,4,4.74,3.99,4.38,2
+E.L.F.,Eyeshadow,6,9.16,4.99,4.64,9
+E.L.F.,Foundation,3,8.32,4.99,4.2,6
+E.L.F.,Lip Liner,1,4.99,4.99,3.7,0
+E.L.F.,Lipstick,3,5.99,4.99,4.3,13
+E.L.F.,Mascara,3,4.99,4.99,4.37,0
+Essie,Nail Polish,4,10.0,10.0,3.55,73
+Fenty,Eyeliner,1,20.0,20.0,,3
+Fenty,Foundation,2,29.5,25.0,,60
+Fenty,Lipstick,2,18.5,18.0,,18
+Glossier,Blush,1,22.0,22.0,,4
+Glossier,Foundation,4,27.0,22.0,,16
+Glossier,Lipstick,1,20.0,20.0,,6
+Green People,Mascara,1,,,,1
+Iman,Blush,1,,,,5
+Iman,Eyebrow,1,,,,0
+Iman,Eyeliner,1,,,,3
+Iman,Eyeshadow,2,,,,20
+Iman,Foundation,4,,,,18
+Iman,Lipstick,1,,,,20
+Iman,Mascara,3,,,,0
+L'Oreal,Blush,2,16.24,15.99,4.8,3
+L'Oreal,Bronzer,1,19.99,19.99,,3
+L'Oreal,Eyeliner,9,12.02,9.29,4.04,16
+L'Oreal,Eyeshadow,1,29.99,29.99,4.0,0
+L'Oreal,Foundation,7,20.46,16.99,4.12,47
+L'Oreal,Lip Liner,2,11.64,11.29,4.2,15
+L'Oreal,Lipstick,7,11.91,10.99,4.72,44
+L'Oreal,Mascara,8,13.38,9.99,4.34,12
+L'Oreal,Nail Polish,9,10.06,7.79,5.0,10
+Lotus Cosmetics Usa,Blush,1,,,,3
+Lotus Cosmetics Usa,Eyeshadow,5,,,,20
+Lotus Cosmetics Usa,Mascara,1,,,,1
+Maia'S Mineral Galaxy,Eyebrow,1,,,,5
+Marcelle,Blush,1,14.99,14.99,5.0,4
+Marcelle,Bronzer,2,19.99,19.99,,4
+Marcelle,Eyeliner,4,12.99,10.99,4.0,18
+Marcelle,Eyeshadow,1,13.99,13.99,,4
+Marcelle,Foundation,2,20.49,17.99,5.0,8
+Marcelle,Lip Liner,3,11.32,10.99,3.0,18
+Marcelle,Lipstick,1,11.99,11.99,,21
+Marcelle,Mascara,1,10.99,10.99,4.5,2
+Marienatie,Blush,1,,,,2
+Marienatie,Eyeliner,2,,,,4
+Marienatie,Eyeshadow,2,,,,26
+Marienatie,Foundation,1,,,,9
+Marienatie,Lipstick,2,,,,12
+Marienatie,Mascara,1,,,,1
+Maybelline,Blush,4,13.06,10.29,4.77,11
+Maybelline,Bronzer,3,13.76,10.29,4.75,4
+Maybelline,Eyeliner,8,9.94,5.99,4.23,16
+Maybelline,Eyeshadow,7,11.85,8.99,3.76,22
+Maybelline,Foundation,10,14.08,10.99,3.88,51
+Maybelline,Lip Liner,1,8.29,8.29,3.5,4
+Maybelline,Lipstick,7,10.7,9.99,4.4,51
+Maybelline,Mascara,11,9.82,7.79,4.16,16
+Maybelline,Nail Polish,3,4.49,4.49,3.43,2
+Milani,Blush,2,8.99,7.99,4.65,10
+Milani,Bronzer,1,9.99,9.99,4.0,2
+Milani,Eyeliner,5,9.59,6.99,4.15,6
+Milani,Eyeshadow,1,12.99,12.99,5.0,0
+Milani,Foundation,1,10.99,10.99,4.4,4
+Milani,Lip Liner,1,3.99,3.99,4.7,7
+Milani,Lipstick,2,6.99,6.99,4.55,46
+Mineral Fusion,Blush,1,32.0,32.0,5.0,3
+Mineral Fusion,Bronzer,1,37.0,37.0,,2
+Mineral Fusion,Eyeliner,1,19.0,19.0,4.5,1
+Mineral Fusion,Foundation,2,37.0,37.0,4.0,2
+Mineral Fusion,Lipstick,1,12.0,12.0,,5
+Mineral Fusion,Mascara,1,19.0,19.0,3.4,2
+Mineral Fusion,Nail Polish,1,10.0,10.0,4.0,3
+Misa,Nail Polish,1,9.39,9.39,5.0,13
+Mistura,Eyeshadow,1,56.49,56.49,2.6,1
+Moov,Nail Polish,3,14.99,14.99,2.5,9
+Nudus,Lipstick,1,,,,15
+Nyx,Blush,12,8.96,6.0,3.0,113
+Nyx,Bronzer,9,8.66,5.0,5.0,47
+Nyx,Eyebrow,18,8.65,4.75,,85
+Nyx,Eyeliner,32,8.16,4.0,,199
+Nyx,Eyeshadow,1,5.99,5.99,5.0,17
+Nyx,Foundation,32,9.89,3.5,4.5,334
+Nyx,Lip Liner,10,7.95,4.0,5.0,174
+Nyx,Lipstick,39,7.5,5.99,4.17,572
+Nyx,Mascara,11,8.32,6.0,,22
+Orly,Nail Polish,4,10.74,8.0,3.67,43
+Pacifica,Blush,1,28.0,28.0,3.6,3
+Pacifica,Bronzer,1,60.0,60.0,4.9,0
+Pacifica,Eyeliner,1,16.0,16.0,5.0,0
+Pacifica,Eyeshadow,4,24.49,14.0,4.2,13
+Pacifica,Lip Liner,1,16.0,16.0,,0
+Pacifica,Lipstick,1,21.0,21.0,4.3,1
+Pacifica,Mascara,2,24.5,21.0,4.5,0
+Pacifica,Nail Polish,2,21.5,21.5,5.0,0
+Penny Lane Organics,Lipstick,1,,,,7
+Physicians Formula,Blush,8,17.3,8.99,4.51,2
+Physicians Formula,Bronzer,9,20.21,16.99,4.24,8
+Physicians Formula,Eyeliner,9,14.52,12.99,4.62,3
+Physicians Formula,Eyeshadow,3,13.92,10.49,4.7,0
+Physicians Formula,Foundation,8,18.55,12.99,4.21,13
+Physicians Formula,Mascara,6,16.49,15.79,3.75,10
+Piggy Paint,Nail Polish,1,11.99,11.99,4.3,20
+Pure Anada,Blush,3,12.0,12.0,4.3,14
+Pure Anada,Bronzer,1,12.0,12.0,5.0,1
+Pure Anada,Eyeliner,1,14.0,14.0,4.0,2
+Pure Anada,Eyeshadow,2,8.0,8.0,4.5,33
+Pure Anada,Foundation,4,20.5,12.0,4.1,44
+Pure Anada,Lipstick,1,14.0,14.0,4.3,14
+Pure Anada,Mascara,1,14.0,14.0,4.6,2
+Pure Anada,Nail Polish,3,13.33,10.0,4.93,16
+Rejuva Minerals,Blush,1,,,,3
+Rejuva Minerals,Bronzer,2,,,,3
+Rejuva Minerals,Eyeshadow,2,,,,10
+Rejuva Minerals,Foundation,1,,,,10
+Revlon,Blush,2,13.49,13.49,5.0,7
+Revlon,Eyeliner,4,11.62,11.49,4.35,5
+Revlon,Eyeshadow,1,14.49,14.49,5.0,0
+Revlon,Foundation,7,19.75,18.29,4.3,40
+Revlon,Lip Liner,1,11.49,11.49,5.0,7
+Revlon,Lipstick,11,12.06,10.99,4.34,102
+Revlon,Nail Polish,3,6.99,6.99,4.4,39
+Sally B'S Skin Yummies,Eyeshadow,1,,,,1
+Sally B'S Skin Yummies,Lipstick,1,,,,6
+Salon Perfect,Nail Polish,1,6.99,6.99,,31
+Sante,Blush,1,23.49,23.49,3.0,0
+Sante,Eyeliner,1,17.29,17.29,3.9,3
+Sante,Eyeshadow,1,24.49,24.49,5.0,3
+Sante,Foundation,1,27.49,27.49,3.8,0
+Sante,Lip Liner,1,20.49,20.49,4.4,1
+Sante,Nail Polish,1,19.29,19.29,4.4,1
+Sinful Colours,Nail Polish,1,2.99,2.99,4.3,35
+Smashbox,Blush,3,31.0,29.0,,8
+Smashbox,Bronzer,2,33.0,32.0,,2
+Smashbox,Eyebrow,7,31.43,21.0,,16
+Smashbox,Eyeliner,6,21.33,19.0,,23
+Smashbox,Eyeshadow,7,35.29,18.0,,39
+Smashbox,Foundation,9,39.0,25.0,,83
+Smashbox,Lipstick,6,22.5,21.0,,160
+Smashbox,Mascara,6,22.17,22.0,,0
+Stila,Blush,2,51.0,51.0,,0
+Stila,Bronzer,1,46.99,46.99,,2
+Stila,Eyeliner,1,36.0,36.0,,0
+Suncoat,Eyeliner,1,16.99,16.99,3.5,0
+Suncoat,Mascara,1,16.49,16.49,3.4,0
+Suncoat,Nail Polish,4,15.64,8.29,3.92,17
+W3Llpeople,Foundation,1,,,,1
+Wet N Wild,Eyeliner,5,5.69,1.99,4.5,8
+Wet N Wild,Eyeshadow,3,3.92,1.99,4.6,2
+Wet N Wild,Lipstick,2,2.99,1.99,4.6,8
+Wet N Wild,Mascara,1,3.49,3.49,5.0,0
+Wet N Wild,Nail Polish,1,1.99,1.99,5.0,2
+Zorah,Eyeliner,1,24.0,24.0,3.3,2
+Zorah,Mascara,1,27.0,27.0,4.8,0
+Zorah Biocosmetiques,Eyeliner,1,,,,1
+Zorah Biocosmetiques,Eyeshadow,1,,,,3
