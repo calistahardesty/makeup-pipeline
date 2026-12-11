@@ -20,10 +20,21 @@ from transform import brand_summary
 PRODUCTS_FILE = "cache/products_clean.csv"
 TAGS_FILE = "cache/product_tags.csv"
 
-st.set_page_config(page_title="Best Makeup for Your Money", layout="wide")
+# Shades of pink and purple for the charts (the page colors are in
+# .streamlit/config.toml). Pinks and purples alternate so neighbors differ.
+PINK = "#D63384"
+PURPLE = "#9B5DE5"
+PINKS_AND_PURPLES = ["#D63384", "#7B2CBF", "#F48FB1", "#B388EB", "#C2185B",
+                     "#9B5DE5", "#FF80AB", "#5A189A", "#F06292", "#C77DFF"]
+
+st.set_page_config(page_title="Best Makeup for Your Money", page_icon="💄",
+                   layout="wide")
 st.title("Best Makeup for Your Money")
 st.caption("For budget-conscious shoppers: compare makeup brands by price, rating "
            "and labels. Data: the Makeup API (makeup-api.herokuapp.com).")
+st.caption("Note: the API's prices were collected in 2016-2017 and some may be in "
+           "Canadian dollars, so they are best for comparing brands, not for "
+           "today's exact price. Use \"Find it\" to check current prices.")
 
 if not os.path.exists(PRODUCTS_FILE):
     st.error("No data yet. Run the pipeline first: python code/pipeline.py")
@@ -78,6 +89,7 @@ with left:
     by_brand = brand_summary(shown).sort_values("avg_price")
     fig = px.bar(by_brand, x="avg_price", y="brand", orientation="h",
                  hover_data=["products", "min_price", "avg_rating"],
+                 color_discrete_sequence=[PINK],
                  labels={"avg_price": "Average price ($)", "brand": ""},
                  title=f"Average {product_type.lower()} price by brand")
     st.plotly_chart(fig, key="price_by_brand")
@@ -89,6 +101,7 @@ with right:
     else:
         fig = px.scatter(rated, x="price", y="rating", color="brand",
                          hover_name="name",
+                         color_discrete_sequence=PINKS_AND_PURPLES,
                          labels={"price": "Price ($)", "rating": "Rating (0-5)"},
                          title="Price vs. rating: top left is the best deal")
         st.plotly_chart(fig, key="price_vs_rating")
@@ -96,15 +109,17 @@ with right:
 st.subheader(f"The 10 cheapest: {product_type.lower()}")
 st.dataframe(
     shown.nsmallest(10, "price")[["brand", "name", "price", "rating",
-                                  "shade_count", "tags", "product_link"]],
+                                  "shade_count", "tags", "shop_link"]],
     hide_index=True,
-    column_config={"product_link": st.column_config.LinkColumn("Link")},
+    column_config={"shop_link": st.column_config.LinkColumn(
+        "Shop", display_text="Find it")},
 )
 
 type_tags = tags[tags["product_type"] == product_type]
 if not type_tags.empty:
     label_counts = type_tags["tag"].value_counts().head(10).reset_index()
     fig = px.bar(label_counts, x="tag", y="count",
+                 color_discrete_sequence=[PURPLE],
                  labels={"tag": "", "count": "Products"},
                  title=f"Most common labels on {product_type.lower()}")
     st.plotly_chart(fig, key="labels")

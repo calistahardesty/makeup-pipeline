@@ -1,0 +1,9 @@
+# The dashboard's look: shades of pink and purple. Streamlit reads this file
+# automatically when the app starts.
+[theme]
+base = "light"
+primaryColor = "#D63384"             # sliders, checkboxes, buttons: raspberry pink
+backgroundColor = "#FFF5FA"          # the page: blush pink
+secondaryBackgroundColor = "#EFE3FA" # the sidebar and widgets: lavender
+textColor = "#3D1A4F"                # a deep plum, easier to read than black
+font = "sans serif"

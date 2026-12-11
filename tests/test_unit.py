@@ -8,6 +8,7 @@ from transform import (
     clean_products,
     clean_tags,
     clean_text,
+    shop_link,
     tags_table,
 )
 
@@ -68,3 +69,10 @@ def test_brand_summary():
                            & (summary["product_type"] == "Lipstick")]
     assert nyx_lipstick["avg_price"].item() == 6.5
     assert len(summary) == 3
+
+
+def test_shop_link():
+    link = shop_link("Maybelline", "Lip Colour™")
+    assert link.startswith("https://www.google.com/search?tbm=shop&q=")
+    assert "Maybelline+Lip+Colour" in link      # spaces become +
+    assert " " not in link

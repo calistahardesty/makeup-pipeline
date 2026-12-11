@@ -9,15 +9,19 @@ What v1 and v2 showed was wrong with the raw data, and what fixes it here:
 - brand names are lowercase            -> title case, extra spaces removed
 - product_colors is a list per product -> counted into shade_count
 - tag_list is a list with mixed case   -> lowercased, then exploded (one row per tag)
+- product_link is from 2016-17, many dead -> shop_link, a shopping search we build
 """
 
 import html
+from urllib.parse import quote_plus
 
 import pandas as pd
 
 PRODUCT_COLUMNS = ["product_id", "brand", "name", "product_type", "price",
                    "currency", "rating", "shade_count", "tags", "vegan",
-                   "cruelty_free", "natural", "product_link"]
+                   "cruelty_free", "natural", "product_link", "shop_link"]
+
+SHOP_SEARCH = "https://www.google.com/search?tbm=shop&q="
 
 
 def clean_text(value) -> str:
@@ -38,6 +42,12 @@ def clean_tags(tags) -> list[str]:
     if not isinstance(tags, list):
         return []
     return [clean_text(tag).lower() for tag in tags if clean_text(tag)]
+
+
+def shop_link(brand: str, name: str) -> str:
+    """A Google Shopping search for the product. The API's own product links are
+    from 2016-17 and many no longer work; a search always does."""
+    return SHOP_SEARCH + quote_plus(f"{brand} {name}")
 
 
 def clean_products(raw: list[dict]) -> pd.DataFrame:
@@ -65,6 +75,8 @@ def clean_products(raw: list[dict]) -> pd.DataFrame:
     products["cruelty_free"] = products["tags"].apply(
         lambda tags: "cruelty free" in tags)
     products["natural"] = products["tags"].apply(lambda tags: "natural" in tags)
+    products["shop_link"] = products.apply(
+        lambda row: shop_link(row["brand"], row["name"]), axis=1)
 
     keep = (products["brand"] != "") & (products["product_type"] != "")
     return products.loc[keep, PRODUCT_COLUMNS].reset_index(drop=True)
